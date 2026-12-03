@@ -8,210 +8,201 @@
 
 
 
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-argentina.blanco.h.250.png"  ,Cadena 3
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-argentina.blanco.h.250.png"  ,Cadena 3
 #EXTVLCOPT:http-user-agent=mpv
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO3_SC
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-cordoba.blanco.h.250.png"  ,Cadena 3 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-cordoba.blanco.h.250.png"  ,Cadena 3 (Cordoba)
 https://playerservices.streamtheworld.com/api/livestream-redirect/AM700.mp3
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-la-plata.blanco.h.250.png"  ,Cadena 3 (Bs. As. - La Plata)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-la-plata.blanco.h.250.png"  ,Cadena 3 (Bs. As. - La Plata)
 https://playerservices.streamtheworld.com/api/livestream-redirect/C3LAPLATA.mp3
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-mendoza.blanco.h.250.png"  ,Cadena 3 (Mendoza)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-mendoza.blanco.h.250.png"  ,Cadena 3 (Mendoza)
 https://liveradio.mediainbox.net/c3mendoza.mp3
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-rosario.blanco.h.250.png"  ,Cadena 3 (Santa Fe - Rosario)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="RadioCadena.ar" tvg-name="RadioCadena.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena3-rosario.blanco.h.250.png"  ,Cadena 3 (Santa Fe - Rosario)
 #EXTVLCOPT:http-user-agent=mpv
 https://playerservices.streamtheworld.com/api/livestream-redirect/c3rosario.mp3
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena-heat.blanco.h.250.png"  ,Cadena Heat (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cadena-heat.blanco.h.250.png"  ,Cadena Heat (Cordoba)
 https://playerservices.streamtheworld.com/api/livestream-redirect/CADENAHEAT_SC
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cosquin-rock-radio.blanco.h.250.png"  ,Cosquin Rock Radio (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.cosquin-rock-radio.blanco.h.250.png"  ,Cosquin Rock Radio (Cordoba)
 https://playerservices.streamtheworld.com/api/livestream-redirect/cosquinrock.mp3
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.102-3-FM.blanco.h.250.png"  ,FM 102.3 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.102-3-FM.blanco.h.250.png"  ,FM 102.3 (Cordoba)
 https://radios.solumedia.com:6276/stream
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.kuarteto-radio.blanco.h.250.png"  ,Kuarteto.com (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.kuarteto-radio.blanco.h.250.png"  ,Kuarteto.com (Cordoba)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://sslstream.online/8408/stream
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.la-popu.color.h.250.png"  ,La Popu - FM 92.3 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.la-popu.color.h.250.png"  ,La Popu - FM 92.3 (Cordoba)
 https://playerservices.streamtheworld.com/api/livestream-redirect/LAPOPU_SC
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.lv2-lvdos.v2.color.c.250.png"  ,LV2 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.lv2-lvdos.v2.color.c.250.png"  ,LV2 (Cordoba)
 #EXTVLCOPT:http-referrer=https://render.edge-apps.net/
 #EXTVLCOPT:http-origin=https://render.edge-apps.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://ice3.edge-apps.net/ros3-lv2/live/playlist.m3u8
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.mia-fm-104-1.color.c.250.png"  ,Mia - FM 104.1 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.mia-fm-104-1.color.c.250.png"  ,Mia - FM 104.1 (Cordoba)
 https://playerservices.streamtheworld.com/api/livestream-redirect/FM1041_56AAC_SC
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.radio-mitre-cordoba.color.h.250.png"  ,Mitre Cordoba - AM 810 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.radio-mitre-cordoba.color.h.250.png"  ,Mitre Cordoba - AM 810 (Cordoba)
 https://playerservices.streamtheworld.com/api/livestream-redirect/AM810_56AAC.aac
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.Planeta-Cuarteto.250.png"  ,Planeta Cuarteto (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.Planeta-Cuarteto.250.png"  ,Planeta Cuarteto (Cordoba)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://streaming.radiosenlinea.com.ar/8470/stream
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.pobre-johnny-88.9.color.c.250.png"  ,Pobre Jhonny - FM 88.9 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.pobre-johnny-88.9.color.c.250.png"  ,Pobre Jhonny - FM 88.9 (Cordoba)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://stream4.suenas.net/pobrejohnny
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.maxima-fm-98.3.color.c.250.png"  ,Radio Maxima 89.3 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.maxima-fm-98.3.color.c.250.png"  ,Radio Maxima 89.3 (Cordoba)
 https://streaming01.shockmedia.com.ar:10743/;stream.mp3
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.radio_sucesos.color.250.png"  ,Radio Sucesos 104.7 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.radio_sucesos.color.250.png"  ,Radio Sucesos 104.7 (Cordoba)
 #EXTVLCOPT:http-referrer=https://radioarg.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://vofile.ru/Argentina/susenos/icecast.audio
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.radio-suquia.blanco.h.250.png"  ,Radio Suquia 96.5 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.radio-suquia.blanco.h.250.png"  ,Radio Suquia 96.5 (Cordoba)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://streaming01.shockmedia.com.ar:10945/;
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.radio-suquia-plus.blanco.h.250.png"  ,Radio Suquia Plus 98.9 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.radio-suquia-plus.blanco.h.250.png"  ,Radio Suquia Plus 98.9 (Cordoba)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://streaming01.shockmedia.com.ar/9910/;
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.rockandpop.org.250.png"  ,Rock&Pop 87.9 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.rockandpop.org.250.png"  ,Rock&Pop 87.9 (Cordoba)
 https://streaming.gostreaming.com.ar:10985/stream
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.580-srt.color.h.250.png"  ,Universidad 580 (Cordoba)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.580-srt.color.h.250.png"  ,Universidad 580 (Cordoba)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://radios.solumedia.com:10976/stream
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-am870.v2.png"  ,Nacional AM 870 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-am870.v2.png"  ,Nacional AM 870 (Bs. As.)
 https://sa.mp3.icecast.magma.edge-access.net/sc_rad1
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-clasica.v2.png"  ,Nacional Clasica (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-clasica.v2.png"  ,Nacional Clasica (Bs. As.)
 https://sa.mp3.icecast.magma.edge-access.net/sc_rad37
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-rae.v2.png"  ,Nacional Exterior (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-rae.v2.png"  ,Nacional Exterior (Bs. As.)
 https://sa.mp3.icecast.magma.edge-access.net/sc_rad35
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-folklorica.v2.png"  ,Nacional Folklorica (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-folklorica.v2.png"  ,Nacional Folklorica (Bs. As.)
 https://sa.mp3.icecast.magma.edge-access.net/sc_rad38
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-rock.v2.png"  ,Nacional Rock (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-nacional-rock.v2.png"  ,Nacional Rock (Bs. As.)
 https://sa.mp3.icecast.magma.edge-access.net/sc_rad39
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.bsas.dsports-radio.color.h.250.png"  ,Dsports Radio - FM103.1 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.bsas.dsports-radio.color.h.250.png"  ,Dsports Radio - FM103.1 (Bs. As.)
 https://playerservices.streamtheworld.com/api/livestream-redirect/DSPORTSRADIOAAC.aac
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.destape-am1070.blanco.c.png"  ,El Destape - AM 1070 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.destape-am1070.blanco.c.png"  ,El Destape - AM 1070 (Bs. As.)
 https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="RadioLa100.ar" tvg-name="RadioLa100.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.bsas.la-cien-fm.color.h.250.png"  ,La Cien FM 99.9 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="RadioLa100.ar" tvg-name="RadioLa100.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.bsas.la-cien-fm.color.h.250.png"  ,La Cien FM 99.9 (Bs. As.)
 #EXTVLCOPT:http-referrer=https://radioarg.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://vofile.ru/Argentina/la-100/icecast.audio
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-la-red.blanco.c.250.png"  ,La Red - AM 910 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-la-red.blanco.c.250.png"  ,La Red - AM 910 (Bs. As.)
 https://26653.live.streamtheworld.com/LA_RED_AM910AAC.aac
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://masmusica.lanacion.com.ar/assets/img/logo-masmusica.png"  ,LN+ musica - FM 104.9 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://masmusica.lanacion.com.ar/assets/img/logo-masmusica.png"  ,LN+ musica - FM 104.9 (Bs. As.)
 https://api-distribucion-ln.lnapps.com.ar/audiofm1049
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://recursosweb.prisaradio.com/fotos/original/010002994540.png"  ,Los 40 Principales (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://recursosweb.prisaradio.com/fotos/original/010002994540.png"  ,Los 40 Principales (Bs. As.)
 #EXTVLCOPT:http-referrer=https://radioarg.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://edge03.radiohdvivo.com/los40
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.bsas.radio-mitre.color.h.250.png"  ,Mitre - AM 790 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.bsas.radio-mitre.color.h.250.png"  ,Mitre - AM 790 (Bs. As.)
 http://45.188.229.33:8000/play/a1dt/index.m3u8
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://media.radio10.com.ar/adjuntos/220/imagenes/043/550/0043550469.png"  ,Radio 10 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://media.radio10.com.ar/adjuntos/220/imagenes/043/550/0043550469.png"  ,Radio 10 (Bs. As.)
 https://radio10.stweb.tv/radio10/live/playlist.m3u8
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="RadioContinental.ar" tvg-name="RadioContinental.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-continental-am590.gris.v.250.png"  ,Radio Continental AM 590 (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="RadioContinental.ar" tvg-name="RadioContinental.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.radio-continental-am590.gris.v.250.png"  ,Radio Continental AM 590 (Bs. As.)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://frontend.radiohdvivo.com/continental/live
 
 
-#EXTINF:-1 tvg-chno="01" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.rivadavia-am630.blanco.v4.250.png"  ,Radio Rivadavia 630 AM (Bs. As.)
+#EXTINF:-1 tvg-chno="1" group-title="Radios"  radio="true"   tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.rivadavia-am630.blanco.v4.250.png"  ,Radio Rivadavia 630 AM (Bs. As.)
 https://27403.live.streamtheworld.com/RIVADAVIAAAC_SC?dist=triton-widget&pname=tdwidgets
 
 
-#EXTINF:-1 tvg-chno="02" group-title="Radios Stream"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.Planeta-Cuarteto.250.png"  ,Planeta Cuarteto ᴴᴰ (Cordoba)
+#EXTINF:-1 tvg-chno="2" group-title="Radios Stream"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.cba.Planeta-Cuarteto.250.png"  ,Planeta Cuarteto ᴴᴰ (Cordoba)
 #EXTVLCOPT:http-referrer=https://planetacuarteto.com.ar
 #EXTVLCOPT:http-origin=https://planetacuarteto.com.ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://183.giatvcdn.com/ssh101/ssh101/planetatv26/playlist.m3u8
 
 
-#EXTINF:-1 tvg-chno="02" group-title="Radios Stream"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.latina-tv.v2.svg"  ,Latina Tv ᴴᴰ
+#EXTINF:-1 tvg-chno="2" group-title="Radios Stream"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.latina-tv.v2.svg"  ,Latina Tv ᴴᴰ
 #EXTVLCOPT:http-referrer=https://www.canal26.com
 #EXTVLCOPT:http-origin=https://www.canal26.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://stream-gtlc.telecentro.net.ar/hls/latinatvhls/main.m3u8
 
 
-#EXTINF:-1 tvg-chno="02" group-title="Radios Stream"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/vorterix.v.250.png"  ,Vorterix ᴴᴰ (Bs. As.)
+#EXTINF:-1 tvg-chno="2" group-title="Radios Stream"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/vorterix.v.250.png"  ,Vorterix ᴴᴰ (Bs. As.)
 #EXTVLCOPT:http-referrer=https://vmf.edge-apps.net
 #EXTVLCOPT:http-origin=https://vmf.edge-apps.net
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://g3.mc-slo.transport.edge-access.net/a08/ngrp:vorterix_video1-20057_all/vorterix_video1-20057_720p.m3u8
 
 
-#EXTINF:-1 tvg-chno="06" group-title="Nacional"  tvg-id="America.ar" tvg-name="America.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.America_Television.svg"  ,America TV ᴴᴰ
+#EXTINF:-1 tvg-chno="6" group-title="Nacional"  tvg-id="America.ar" tvg-name="America.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.America_Television.svg"  ,America TV ᴴᴰ
 https://g1.vxral-hor.transport.edge-access.net/a07/ngrp:americahls-100056_all/playlist_720p.m3u8
 
 
-#EXTINF:-1 tvg-chno="07" group-title="Nacional"  tvg-id="TVPublica.ar" tvg-name="TVPublica.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.canal-siete.2026.color.v2.v.svg"  ,Canal 7 ᴴᴰ
+#EXTINF:-1 tvg-chno="7" group-title="Nacional"  tvg-id="TVPublica.ar" tvg-name="TVPublica.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.canal-siete.2026.color.v2.v.svg"  ,Canal 7 ᴴᴰ
 #EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
 #EXTVLCOPT:http-origin=https://vmf.edge-apps.net/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://g4.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist.m3u8
 
 
-#EXTINF:-1 tvg-chno="09" group-title="Nacional"  tvg-id="ElNueve.ar" tvg-name="ElNueve.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.el_nueve.color.png"  ,El Nueve ᴴᴰ
+#EXTINF:-1 tvg-chno="9" group-title="Nacional"  tvg-id="ElNueve.ar" tvg-name="ElNueve.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/arg.el_nueve.color.png"  ,El Nueve ᴴᴰ
 http://181.209.37.74:8001/play/a08k/index.m3u8?token=miguel2026
 
 
@@ -225,8 +216,8 @@ http://45.188.229.33:8000/play/a1dm/index.m3u8
 https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
 
 
-#EXTINF:-1 tvg-chno="20" group-title="Noticias"  tvg-id="A24.ar" tvg-name="A24.ar"  tvg-logo="https://geo.edge.pontiscloud.com:9002/images/51/CH_LOGO/800/542/0/0/2944696007343.png"  ,A24 ᴴᴰ
-https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true
+#EXTINF:-1 tvg-chno="20" group-title="Noticias"  tvg-id="A24.ar" tvg-name="A24.ar"  tvg-logo="https://geo.edge.pontiscloud.com:9002/images/51/CH_LOGO/800/542/0/0/2944696007343.png"  ,A24
+http://181.209.37.74:8001/play/a05u/index.m3u8?token=miguel2026
 
 
 #EXTINF:-1 tvg-chno="21" group-title="Noticias"  tvg-id="C5N.ar" tvg-name="C5N.ar"  tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/C5NAR.png?raw=true"  ,C5N
@@ -482,11 +473,6 @@ http://190.60.37.115:8001/play/a0k1/index.m3u8
 http://190.60.37.115:8001/play/a0ld/index.m3u8
 
 
-#EXTINF:-1 tvg-chno="124" group-title="Kids +10"  tvg-id="Nickelodeon.ar" tvg-name="Nickelodeon.ar"  tvg-logo="https://clarovideocdn3.clarovideo.net/EPG/REPORTTV/LOGOS/3952/3952_t-290x163.png"  ,Nickelodeon ᴴᴰ
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a03v
-
-
 #EXTINF:-1 tvg-chno="125" group-title="Kids +10"  tvg-id="PakaPaka.ar" tvg-name="PakaPaka.ar"  tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/PAKAP.png?raw=true"  ,Paka Paka
 http://181.209.37.74:8001/play/a05t/index.m3u8?token=miguel2026
 
@@ -618,8 +604,7 @@ https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
 
 
 #EXTINF:-1 tvg-chno="180" group-title="Golden"  tvg-id="Golden.ar" tvg-name="Golden.ar"  tvg-logo="https://i.ibb.co/s1yPj71/worldtv2.png"  ,Golden ᴴᴰ
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a0be
+http://190.60.37.115:8001/play/a0mi/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="181" group-title="Golden"  tvg-id="Golden.ar" tvg-name="Golden.ar"  tvg-logo="https://i.ibb.co/s1yPj71/worldtv2.png"  ,Golden | ViX ᴴᴰ
@@ -659,7 +644,7 @@ http://38.7.195.44:8000/play/a0di
 
 
 #EXTINF:-1 tvg-chno="190" group-title="Universal+" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/Universal_Premiere.v2.svg"  ,Universal Premiere ᴴᴰ
-http://38.7.195.44:8000/play/a0du
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/64.m3u8
 
 
 #EXTINF:-1 tvg-chno="190" group-title="Universal+" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/Universal_Premiere.v2.svg"  ,Universal Premiere ᴴᴰ (Oeste)
@@ -671,7 +656,8 @@ https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/ciqsqqxp8g/
 
 
 #EXTINF:-1 tvg-chno="191" group-title="Universal+" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/Universal_Cinema.v2.svg"  ,Universal Cinema ᴴᴰ
-http://38.7.195.44:8000/play/a0fg
+#EXTVLCOPT:http-user-agent=VLC
+http://209.14.108.65:8000/play/a090/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="191" group-title="Universal+" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/Universal_Cinema.v2.svg"  ,Universal Cinema ᴴᴰ (Oeste)
@@ -911,8 +897,9 @@ http://181.78.14.26:4000/play/a034/index.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15617
 
 
-#EXTINF:-1 tvg-chno="321" group-title="Life.Novelas" tvg-logo="https://kanalddrama.com/images/logo.png"  ,Kanal D Drama ᴴᴰ
-http://38.7.195.44:8000/play/a0gb
+#EXTINF:-1 tvg-chno="321" group-title="Life.Novelas" tvg-logo="https://kanalddrama.com/images/logo.png"  ,Kanal D Drama ᴴᴰ (Norte)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-canelatv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-chno="322" group-title="Life.Novelas"  tvg-id="LasEstrellas.ar" tvg-name="LasEstrellas.ar"  tvg-logo="https://staticm11.app.flow.com.ar/images/content/600/400/_kgmFqamO2LVQh4NrsRpjA?tags=CH_LOGO"  ,Las Estrellas Int. ᴴᴰ
@@ -928,7 +915,7 @@ https://novelisimaottera-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
 
 #EXTINF:-1 tvg-chno="324" group-title="Life.Novelas"  tvg-id="Pasiones.ar" tvg-name="Pasiones.ar"  tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/pasiones.png"  ,Pasiones ᴴᴰ
 #EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a01k
+http://209.14.108.65:8000/play/a093/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="325" group-title="Life.Novelas"  tvg-id="TLNovelas.ar" tvg-name="TLNovelas.ar"  tvg-logo="https://geo.edge.pontiscloud.com:9002/images/301/CH_LOGO/160/160/0/0/9347484107170.png?worldtv2"  ,TLNovelas ᴴᴰ
@@ -940,7 +927,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/57.m3u8
 
 
 #EXTINF:-1 tvg-chno="307" group-title="Life"  tvg-id="SunChannel.ar" tvg-name="SunChannel.ar"  tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/SUNCH.png?raw=true"  ,Sun Channel ᴴᴰ
-http://38.7.195.44:8000/play/a0e0
+http://190.60.37.115:8001/play/a0an/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="310" group-title="Life.Food" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/alc_tv-a_la_cocina_tv.color.svg"  ,A la cocina TV ᴴᴰ (Peru)
@@ -956,8 +943,7 @@ http://45.188.229.33:8000/play/a1d5/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="312" group-title="Life.Food" tvg-logo="https://assets.elgourmet.com/wp-content/uploads/2023/04/Group-3.png"  ,El Gourmet ᴴᴰ (Norte)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a023
+http://190.60.37.115:8001/play/a0tq/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="313" group-title="Life.Food"  tvg-id="FoodNetwork.ar" tvg-name="FoodNetwork.ar"  tvg-logo="https://clarovideocdn3.clarovideo.net/EPG/REPORTTV/LOGOS/3450/3450_t-290x163.png"  ,Food Network ᴴᴰ
@@ -991,7 +977,7 @@ http://181.78.14.26:4000/play/a07g/index.m3u8
 
 #EXTINF:-1 tvg-chno="353" group-title="Cultura"  tvg-id="NationalGeographic.ar" tvg-name="NationalGeographic.ar"  tvg-logo="https://clarovideocdn3.clarovideo.net/EPG/REPORTTV/LOGOS/2710/2710_t-290x163.png"  ,Nat Geo ᴴᴰ
 #EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a0s0
+http://209.14.108.65:8000/play/a08t/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="354" group-title="Cultura"  tvg-id="Discovery.ar" tvg-name="Discovery.ar"  tvg-logo="https://cdn.bo.flow.com.ar/images/content/400/400/EsvkD06EpyPQG58R6A82yA?tags=CH_LOGO"  ,Discovery Channel ᴴᴰ
@@ -1003,7 +989,7 @@ http://45.188.229.33:8000/play/a1d7/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="356" group-title="Cultura" tvg-logo="https://github.com/masterentertainment/listas/blob/main/logos/DSID.png?raw=true"  ,Discovery ID ᴴᴰ
-http://38.7.195.44:8000/play/a0g9
+http://190.60.37.115:8001/play/a0lb/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="357" group-title="Cultura"  tvg-id="DiscoveryScience.ar" tvg-name="DiscoveryScience.ar"  tvg-logo="https://cdn.bo.flow.com.ar/images/content/400/400/bPn-aBUgxpA0FNYgsVIkyw?tags=CH_LOGO"  ,Discovery Science ᴴᴰ
@@ -1247,6 +1233,10 @@ http://181.119.177.253:8000/play/a04o/index.m3u8
 
 #EXTINF:-1 tvg-chno="484" group-title="Musica Conciertos" tvg-logo="https://today.ucsd.edu/news_uploads/_social/DES-Arts-Channel-Feb24.jpg"  ,The ARTS channel ᴴᴰ (UE)
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+
+
+#EXTINF:-1 tvg-chno="485" group-title="Musica VOD" ,TotalMusic ᴴᴰ
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 
 
 #EXTINF:-1 tvg-chno="490" group-title="Musica VOD" tvg-logo="https://clubbingtv.com/wp-content/uploads/2019/11/Clubbing_TV_logoWhiteCircle-150x150-1.png"  ,CLUBBING TV ᴴᴰ
@@ -1529,8 +1519,7 @@ http://190.60.37.115:8001/play/a0i9/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="561" group-title="ESPN"  tvg-id="ESPN HD.cl" tvg-name="ESPN HD.cl"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_1_chile.blanco.svg"  ,ESPN ᴴᴰ (Chile)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a02z
+http://45.188.229.33:8000/play/a13h/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="561" group-title="ESPN"  tvg-id="ESPN.co" tvg-name="ESPN.co"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_1_colombia.blanco.svg"  ,ESPN (Colombia)
@@ -1561,9 +1550,13 @@ http://190.60.37.115:8001/play/a0i1/index.m3u8
 http://45.188.229.33:8000/play/a1jq/index.m3u8
 
 
-#EXTINF:-1 tvg-chno="562" group-title="ESPN"  tvg-id="ESPN 2.co" tvg-name="ESPN 2.co"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_2_colombia.blanco.svg"  ,ESPN 2 ᴴᴰ (Colombia)
+#EXTINF:-1 tvg-chno="562" group-title="ESPN"  tvg-id="ESPN 2.co" tvg-name="ESPN 2.co"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_2_colombia.blanco.svg"  ,ESPN 2 (Colombia)
 #EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a01l
+http://209.14.108.65:8000/play/a019/index.m3u8
+
+
+#EXTINF:-1 tvg-chno="562" group-title="ESPN"  tvg-id="Espn2.ar" tvg-name="Espn2.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_2_colombia.blanco.svg"  ,ESPN 2 (Colombia)
+http://45.188.229.33:8000/play/a1ke/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="562" group-title="ESPN" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_2_sur.blanco.svg"  ,ESPN 2 (Sur)
@@ -1586,13 +1579,12 @@ http://streaming.sattvgo.com.br/ESPN3_HD/index.m3u8
 http://181.119.177.253:8000/play/a0cm/index.m3u8
 
 
+#EXTINF:-1 tvg-chno="563" group-title="ESPN" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_3.sur.blanco.svg"  ,ESPN 3 ᴴᴰ (Sur)
+http://181.78.14.26:4000/play/a02q/index.m3u8
+
+
 #EXTINF:-1 tvg-chno="563" group-title="ESPN"  tvg-id="ESPN 3 HD.uy" tvg-name="ESPN 3 HD.uy"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_3.sur.blanco.svg"  ,ESPN 3 ᴴᴰ (Sur)
 http://190.60.37.115:8001/play/a0i5/index.m3u8
-
-
-#EXTINF:-1 tvg-chno="563" group-title="ESPN"  tvg-id="ESPN 3 HD.uy" tvg-name="ESPN 3 HD.uy"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_3.sur.blanco.svg"  ,ESPN 3 ᴴᴰ (Sur)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a029
 
 
 #EXTINF:-1 tvg-chno="564" group-title="ESPN" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_4.brasil.blanco.svg"  ,ESPN 4 ᴴᴰ (Brasil)
@@ -1612,8 +1604,7 @@ http://181.78.14.26:4000/play/a0d2/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="564" group-title="ESPN"  tvg-id="Espn4.ar" tvg-name="Espn4.ar"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_4.sur.blanco.svg"  ,ESPN 4 ᴴᴰ (Sur)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a06n
+http://45.188.229.33:8000/play/a10g/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="565" group-title="ESPN" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_5.brasil.blanco.svg"  ,ESPN 5 ᴴᴰ (Brasil)
@@ -1632,9 +1623,8 @@ http://45.188.229.33:8000/play/a1jy/index.m3u8
 http://190.60.37.115:8001/play/a0i2/index.m3u8
 
 
-#EXTINF:-1 tvg-chno="565" group-title="ESPN"  tvg-id="ESPN 5 HD.uy" tvg-name="ESPN 5 HD.uy"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_5.sur.blanco.svg"  ,ESPN 5 ᴴᴰ (Sur)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a024
+#EXTINF:-1 tvg-chno="565" group-title="ESPN" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_5.sur.blanco.svg"  ,ESPN 5 ᴴᴰ (Sur)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/92.m3u8
 
 
 #EXTINF:-1 tvg-chno="566" group-title="ESPN" tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_6.brasil.blanco.svg"  ,ESPN 6 ᴴᴰ (Brasil)
@@ -1650,8 +1640,7 @@ http://181.78.14.26:4000/play/a03y/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="566" group-title="ESPN"  tvg-id="ESPN 6 HD.uy" tvg-name="ESPN 6 HD.uy"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_6.sur.blanco.svg"  ,ESPN 6 ᴴᴰ (Sur)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a01z
+http://45.188.229.33:8000/play/a12h/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="567" group-title="ESPN"  tvg-id="ESPN 7 HD.uy" tvg-name="ESPN 7 HD.uy"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_7.sur.blanco.svg"  ,ESPN 7 ᴴᴰ (Sur)
@@ -1659,12 +1648,7 @@ http://181.78.14.26:4000/play/a042/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="567" group-title="ESPN"  tvg-id="ESPN 7 HD.uy" tvg-name="ESPN 7 HD.uy"  tvg-logo="https://raw.githubusercontent.com/Mosbysoomby/prolinea/refs/heads/main/Logo2026/ESPN_7.sur.blanco.svg"  ,ESPN 7 ᴴᴰ (Sur)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a014
-
-
-#EXTINF:-1 tvg-chno="570" group-title="FOX +" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/fox.png"  ,FOX ᴴᴰ (Guatemala)
-http://181.119.177.253:8000/play/a0er/index.m3u8
+http://45.188.229.33:8000/play/a1j0/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="570" group-title="FOX +" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/fox.png"  ,FOX ᴴᴰ
@@ -1675,6 +1659,10 @@ http://181.119.177.253:8000/play/a0er/index.m3u8
 #EXTVLCOPT:http-origin=https://www.primevideo.com/
 #EXTVLCOPT:http-user-agent=AivAndroidPlayer/1.0 (AndroidDevice)
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
+
+
+#EXTINF:-1 tvg-chno="570" group-title="FOX +" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/fox.png"  ,FOX ᴴᴰ (Guatemala)
+http://181.119.177.253:8000/play/a0er/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="570" group-title="FOX +" tvg-logo="https://imagenes.gatotv.com/logos/canales/claros/fox.png"  ,FOX ᴴᴰ (Rep. Dom.)
@@ -1904,6 +1892,10 @@ https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 http://190.103.192.6:8080/hls/mystreamkey.m3u8
 
 
+#EXTINF:-1 tvg-chno="701" group-title="Catamarca"  tvg-id="CanalRural.ar" tvg-name="CanalRural.ar"  ,Canal Local (Catamarca - Santa Maria)
+http://181.209.37.74:8001/play/a0e1/index.m3u8?token=miguel2026
+
+
 #EXTINF:-1 tvg-chno="701" group-title="Catamarca" ,Catamarca TV ᴴᴰ (Catamarca)
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR
 
@@ -1951,6 +1943,11 @@ https://online.coopmorteros.coop/canal50/vivo.m3u8
 #EXTVLCOPT:http-referrer=https://player.sensa.com.ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://online.coopmorteros.coop/freyre/freyre.m3u8
+
+
+#EXTINF:-1 tvg-chno="703" group-title="Cordoba Interior"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://fm-comunicar.com.ar/static/custom/logo.png?t=2025-04-26+03%3A00%3A23.371559"  ,Canal 90.7 (Cordoba - Col. Caroya)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://panel.host-live.com:19360/canal907/canal907.m3u8
 
 
 #EXTINF:-1 tvg-chno="703" group-title="Cordoba Interior"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://radiocardinal.com.ar/wp-content/uploads/2023/01/CANAL-99-EN-VIVO.gif"  ,Canal 99 ᴴᴰ (Cordoba - Miramar)
@@ -2037,6 +2034,11 @@ https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
 https://g5.mc-hor.transport.edge-access.net/a14/ngrp:c12_live01-100129_all/Playlist.m3u8?sense=true
 
 
+#EXTINF:-1 tvg-chno="708" group-title="Misiones"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://clarovideocdn3.clarovideo.net/EPG/REPORTTV/LOGOS/1464/1464_t-290x163.png"  ,Canal 2 ᴴᴰ (Misiones - Posadas)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
+
+
 #EXTINF:-1 tvg-chno="708" group-title="Misiones"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://www.canal21tv.com.ar/images/logo.png"  ,Canal 21 ᴴᴰ (Misiones - Posadas)
 #EXTVLCOPT:http-referrer=https://www.canal21tv.com.ar/
 #EXTVLCOPT:http-origin=https://www.canal21tv.com.ar/
@@ -2044,18 +2046,9 @@ https://g5.mc-hor.transport.edge-access.net/a14/ngrp:c12_live01-100129_all/Playl
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 
 
-#EXTINF:-1 tvg-chno="708" group-title="Misiones"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://clarovideocdn3.clarovideo.net/EPG/REPORTTV/LOGOS/1464/1464_t-290x163.png"  ,Canal 2 ᴴᴰ (Misiones - Posadas)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
-https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
-
-
 #EXTINF:-1 tvg-chno="708" group-title="Misiones"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://canalcuatroposadas.com.ar/wp-content/uploads/2024/02/logo-web.png"  ,Canal 4 ᴴᴰ (Misiones - Posadas)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://iptv.ixfo.com.ar:30443/live-HD/C4POS/playlist.m3u8
-
-
-#EXTINF:-1 tvg-chno="708" group-title="Misiones" ,TelePosadas ᴴᴰ (Misiones - Posadas)
-https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
 
 
 #EXTINF:-1 tvg-chno="709" group-title="Neuquen/Rio Negro"  tvg-id="24/7CanaldeNoticias.ar" tvg-name="24/7CanaldeNoticias.ar"  tvg-logo="https://directostv.teleame.com/wp-content/uploads/2017/10/24-7-Canal-de-Noticias-Neuqu%C3%A9n.png"  ,CN 24/7 ᴴᴰ (Neuquen/Rio Negro)
@@ -2078,6 +2071,10 @@ https://vivo.solumedia.com:19360/canal7salta/canal7salta.m3u8
 #EXTINF:-1 tvg-chno="710" group-title="Salta" tvg-logo="https://www.el10tv.com/admin/institucionalUpload/2047841407.svg"  ,El 10 (Salta)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://el10tvstream.digitalnoa.com.ar/memfs/accd8bcb-61b0-416b-bf02-0245cb8267f6.m3u8
+
+
+#EXTINF:-1 tvg-chno="710" group-title="Salta"  tvg-id="MultivisionFederal.ar" tvg-name="MultivisionFederal.ar"  tvg-logo="https://clarovideocdn3.clarovideo.net/EPG/REPORTTV/LOGOS/3260/3260_t-290x163.png"  ,Multivisión Federal ᴴᴰ (Salta)
+http://181.209.37.74:8001/play/a0e3/index.m3u8?token=miguel2026
 
 
 #EXTINF:-1 tvg-chno="710" group-title="Salta"  tvg-id="MultivisionFederal.ar" tvg-name="MultivisionFederal.ar"  tvg-logo="https://clarovideocdn3.clarovideo.net/EPG/REPORTTV/LOGOS/3260/3260_t-290x163.png"  ,Multivisión Federal ᴴᴰ (Salta)
@@ -2115,13 +2112,6 @@ https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTVLCOPT:http-referrer=https://player.sensa.com.ar
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
-
-
-#EXTINF:-1 tvg-chno="713" group-title="Tierra del Fuego"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://www.canal2.com.ar/_next/image?url=%2Fcanal2-logo.png&w=48&q=75"  ,Canal 2 ᴴᴰ (Tierra del Fuego - Ushuaia)
-#EXTVLCOPT:http-referrer=https://www.canal2.com.ar/
-#EXTVLCOPT:http-origin=https://www.canal2.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
-https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="770" group-title="Noticias Mundo" tvg-logo="https://pluspng.com/img-png/al-jazeera-logo-png-al-jazeera-channel-png-pluspng-com-al-jazeera-television-png-268.png"  ,Al Jazeera in English ᴴᴰ (Mundo)
@@ -2180,6 +2170,10 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+
+#EXTINF:-1 tvg-chno="750" group-title="Bolivia" ,Unitel (Bolivia)
+https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8
 
 
 #EXTINF:-1 tvg-chno="751" group-title="Brasil - Noticias" ,CNBC (Brasil)
@@ -2307,11 +2301,11 @@ http://streaming.sattvgo.com.br/WARNER_HD/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="751" group-title="Brasil" ,Band ᴴᴰ (Brasil)
-http://streaming.sattvgo.com.br/BAND_HD/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/77.m3u8
 
 
 #EXTINF:-1 tvg-chno="751" group-title="Brasil" ,Band ᴴᴰ (Brasil)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/77.m3u8
+http://streaming.sattvgo.com.br/BAND_HD/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="751" group-title="Brasil" ,Globo ᴴᴰ (Brasil)
@@ -2504,14 +2498,14 @@ http://45.188.229.33:8000/play/a134/index.m3u8
 http://38.7.195.44:8000/play/a07j
 
 
-#EXTINF:-1 tvg-chno="752" group-title="Chile" tvg-logo="https://americatvguide.com/img/cl/logo/ucv-television.webp"  ,UCV2 (Chile)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a0bl
-
-
 #EXTINF:-1 tvg-chno="752" group-title="Chile" tvg-logo="https://americatvguide.com/img/cl/logo/ucv-television.webp"  ,UCV (Chile)
 #EXTVLCOPT:http-user-agent=VLC
 http://38.7.195.44:8000/play/a0aa
+
+
+#EXTINF:-1 tvg-chno="752" group-title="Chile" tvg-logo="https://americatvguide.com/img/cl/logo/ucv-television.webp"  ,UCV2 (Chile)
+#EXTVLCOPT:http-user-agent=VLC
+http://38.7.195.44:8000/play/a0bl
 
 
 #EXTINF:-1 tvg-chno="752" group-title="Chile"  tvg-id="VIA X HD.cl" tvg-name="VIA X HD.cl"  tvg-logo="https://www.tvchannellists.com/wiki/images/b/b4/V%C3%ADa_X.svg"  ,ViaX (Chile)
@@ -2524,17 +2518,17 @@ http://45.188.229.33:8000/play/a18y/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="752" group-title="Chile"  tvg-id="ZONA LATINA HD.cl" tvg-name="ZONA LATINA HD.cl"  tvg-logo="https://tvdaldia.cl/imgs/canales/zonalatina.png"  ,Zona Latina (Chile)
-#EXTVLCOPT:http-user-agent=VLC
-http://38.7.195.44:8000/play/a06s
-
-
-#EXTINF:-1 tvg-chno="752" group-title="Chile"  tvg-id="ZONA LATINA HD.cl" tvg-name="ZONA LATINA HD.cl"  tvg-logo="https://tvdaldia.cl/imgs/canales/zonalatina.png"  ,Zona Latina (Chile)
 http://190.60.37.115:8001/play/a0n3/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="752" group-title="Chile"  tvg-id="ZONA LATINA HD.cl" tvg-name="ZONA LATINA HD.cl"  tvg-logo="https://tvdaldia.cl/imgs/canales/zonalatina.png"  ,Zona Latina (Chile)
 #EXTVLCOPT:http-user-agent=VLC
 http://209.14.108.65:8000/play/a00j/index.m3u8
+
+
+#EXTINF:-1 tvg-chno="752" group-title="Chile"  tvg-id="ZONA LATINA HD.cl" tvg-name="ZONA LATINA HD.cl"  tvg-logo="https://tvdaldia.cl/imgs/canales/zonalatina.png"  ,Zona Latina (Chile)
+#EXTVLCOPT:http-user-agent=VLC
+http://38.7.195.44:8000/play/a06s
 
 
 #EXTINF:-1 tvg-chno="753" group-title="Colombia - Noticias" tvg-logo="https://onlinetvplayer.com/images/logos/x1x507zd.png"  ,Cable Noticias ᴴᴰ (Colombia)
@@ -2986,16 +2980,16 @@ http://45.188.229.33:8000/play/a1gk/index.m3u8
 http://181.119.177.253:8000/play/a05z/index.m3u8
 
 
+#EXTINF:-1 tvg-chno="756" group-title="El Salvador"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://images.ctfassets.net/upygmu80yh8z/7sqwb9cjEe0G4j9lpZZbgB/2d892517b32f70df67705cd086adf9fd/TCS_2.png"  ,Canal 2 (El Salvador)
+http://181.119.177.253:8000/play/a06f/index.m3u8
+
+
 #EXTINF:-1 tvg-chno="756" group-title="El Salvador"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://cdn.mitvstatic.com/channels/sv_canal-21-nacional_m.png"  ,Canal 21 (El Salvador)
 http://181.119.177.253:8000/play/a06b/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="756" group-title="El Salvador"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/21_el_salvador-mediano.png"  ,Canal 21 (El Salvador)
 http://181.119.177.253:8000/play/a06r/index.m3u8
-
-
-#EXTINF:-1 tvg-chno="756" group-title="El Salvador"  tvg-id="Canal20.ar" tvg-name="Canal20.ar"  tvg-logo="https://images.ctfassets.net/upygmu80yh8z/7sqwb9cjEe0G4j9lpZZbgB/2d892517b32f70df67705cd086adf9fd/TCS_2.png"  ,Canal 2 (El Salvador)
-http://181.119.177.253:8000/play/a06f/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="756" group-title="El Salvador" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Canal_6_TCS.png/500px-Canal_6_TCS.png"  ,Canal 6 (El Salvador)
@@ -3041,6 +3035,54 @@ http://209.14.108.65:8000/play/a091/index.m3u8
 
 #EXTINF:-1 tvg-chno="757" group-title="España" tvg-logo="https://c4d.com.mx/canalesrtve/wp-content/uploads/2021/04/star-tve_head-simple-600x472.png"  ,Star tve ᴴᴰ (España)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/52.m3u8
+
+
+#EXTINF:-1 tvg-chno="670" group-title="EU - Deportes" tvg-logo="https://wordpress.tvtelo.cz/wp-content/uploads/2023/09/ct-sport.png"  ,CT Sport (Rep. Checa)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
+
+
+#EXTINF:-1 tvg-chno="670" group-title="EU - Deportes" tvg-logo="https://images.samsung.com/is/image/samsung/assets/de/explore/entertainment/your-sportsummer-on-samsung-tv-plus/DAZN-FastPlus_Logos_1x1_Square_1000x1000.png?$400_400_PNG$"  ,DAZN Fast+ (EU)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ab47741930c476780515f9a00decb0a:7ab4b9ae5a48aa526e511a913b832769
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://dyqiabnsd224t.cloudfront.net/dash/dazn-linear-504/stream.mpd?p=web
+
+
+#EXTINF:-1 tvg-chno="670" group-title="EU - Deportes" ,EUROSPORT 1 (EU)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
+
+
+#EXTINF:-1 tvg-chno="670" group-title="EU - Deportes" ,EUROSPORT 2 (EU)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
+
+
+#EXTINF:-1 tvg-chno="670" group-title="EU - Deportes" tvg-logo="https://tvepg.eu/img/czechia/logo/sport-1.webp"  ,Sport 1 (Chequia)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+
+
+#EXTINF:-1 tvg-chno="670" group-title="EU - Deportes" tvg-logo="https://tvepg.eu/img/czechia/logo/sport-2.webp"  ,Sport 2 (Chequia)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
 
 
 #EXTINF:-1 tvg-chno="785" group-title="Francia" tvg-logo="https://bcboxoffice.ca/wp-content/uploads/2020/09/box-office-logo.png"  ,BoxOffice Action ᴴᴰ (Francia)
@@ -3683,20 +3725,20 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 
-#EXTINF:-1 tvg-chno="780" group-title="USA - Cine"  tvg-id="AMCPLUS.us" tvg-name="AMCPLUS.us"  tvg-logo="https://amcplus.es/wp-content/themes/amc/img/logo-pie.svg"  ,AMC+ ᴴᴰ (USA)
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59a51164c2c915352f04066a06f6e807:eba5cc362d1d63c0fe6460febca0fd11
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/0f5clvxn6o/out/v1/d5a953bb19734fa3baa1776266887fcb/cenc.mpd
-
-
 #EXTINF:-1 tvg-chno="780" group-title="USA - Cine"  tvg-id="AMCHD.us" tvg-name="AMCHD.us"  tvg-logo="https://clarovideocdn3.clarovideo.net/EPG/REPORTTV/LOGOS/1250/1250_t-290x163.png"  ,AMC ᴴᴰ (USA)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3290efe4c5cf67165e846a0742c22cd9:ddb94463c46af6037432fc026339c09d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/gyczo3tdxu/out/v1/4e9f7dd1b08a404581818c3923af9a93/cenc.mpd
+
+
+#EXTINF:-1 tvg-chno="780" group-title="USA - Cine"  tvg-id="AMCPLUS.us" tvg-name="AMCPLUS.us"  tvg-logo="https://amcplus.es/wp-content/themes/amc/img/logo-pie.svg"  ,AMC+ ᴴᴰ (USA)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59a51164c2c915352f04066a06f6e807:eba5cc362d1d63c0fe6460febca0fd11
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/145.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/0f5clvxn6o/out/v1/d5a953bb19734fa3baa1776266887fcb/cenc.mpd
 
 
 #EXTINF:-1 tvg-chno="780" group-title="USA - Cine"  tvg-id="United States 460Cinemax HDTV (East).us" tvg-name="United States 460Cinemax HDTV (East).us"  tvg-logo="https://www.directv.com/dtvassets/global/channel-icons/c-d/Channel_Icon_Cinemax_East.svg"  ,Cinemax ᴴᴰ (USA) (East)
@@ -3912,15 +3954,15 @@ http://45.188.229.33:8000/play/a1le/index.m3u8
 
 
 #EXTINF:-1 tvg-chno="991" group-title="Feed" ,Feed | No Signal ᴴᴰ (Paraguay)
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/84.m3u8
-
-
-#EXTINF:-1 tvg-chno="991" group-title="Feed" ,Feed | No Signal ᴴᴰ (Paraguay)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/27.m3u8
 
 
 #EXTINF:-1 tvg-chno="991" group-title="Feed" ,Feed | No Signal ᴴᴰ (Paraguay)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/73.m3u8
+
+
+#EXTINF:-1 tvg-chno="991" group-title="Feed" ,Feed | No Signal ᴴᴰ (Paraguay)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/84.m3u8
 
 
 #EXTINF:-1 tvg-chno="991" group-title="Feed" ,Feed | No Signal ᴴᴰ (Paraguay)
